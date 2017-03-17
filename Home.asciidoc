@@ -1,2 +1,5 @@
 # Installation de la base de donnée MySQL
 
+----
+sudo apt-get install mysql-server mysql-client
+----
