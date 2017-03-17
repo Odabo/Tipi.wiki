@@ -13,3 +13,6 @@ Cette commande installe le serveur et le client.
 ----
 mysql -u root -p
 ----
+## Référence
+https://openclassrooms.com/courses/administrez-vos-bases-de-donnees-avec-mysql/installation-de-mysql[Cours Openclassroom sur le sujet]
+
