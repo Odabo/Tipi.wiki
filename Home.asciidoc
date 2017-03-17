@@ -7,3 +7,9 @@ sudo apt-get install mysql-server mysql-client
 ----
 
 Cette commande installe le serveur et le client.
+
+## Connexion à la base de donnée
+
+----
+mysql -u root -p
+----
