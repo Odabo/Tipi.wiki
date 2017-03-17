@@ -1,5 +1,5 @@
 # Installation de la base de donnée MySQL
-
+Exécuter la commande suivante sous un terminal pour installer MySQL :
 ----
 sudo apt-get install mysql-server mysql-client
 ----
