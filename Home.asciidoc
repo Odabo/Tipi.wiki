@@ -13,6 +13,13 @@ Cette commande installe le serveur et le client.
 ----
 mysql -u root -p
 ----
+
+## Créer un utilisateur
+
+----
+GRANT ALL PRIVILEGES ON nom_table.* TO 'sdz'@'localhost' IDENTIFIED BY 'mot_de_passe';
+----
+
 ## Référence
 https://openclassrooms.com/courses/administrez-vos-bases-de-donnees-avec-mysql/installation-de-mysql[Cours Openclassroom sur le sujet]
 
