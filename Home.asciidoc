@@ -50,6 +50,22 @@ limite_departement JSON NOT NULL,
 PRIMARY KEY (code_departement))
 ENGINE=INNODB;
 ----
+
+### Information sur la table
+
+Afficher des tables de la base de donnée
+
+----
+SHOW TABLES;
+----
+
+Afficher les informations sur les colonnes de la tables
+
+----
+DESCRIBE departement
+----
+
+
 ## Référence
 https://openclassrooms.com/courses/administrez-vos-bases-de-donnees-avec-mysql/installation-de-mysql[Cours Openclassroom sur le sujet]
 
