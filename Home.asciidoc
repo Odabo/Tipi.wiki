@@ -29,9 +29,13 @@ SET NAMES 'utf8';
 ## Créer une base de donnée
 
 ----
-CREATE DATABASE geo_data CHARACTER SET 'utf8';
+CREATE DATABASE base_donnee CHARACTER SET 'utf8';
 ----
 
+## Utilisation de la base de donnée
+
+----
+USE base_donnee
 
 
 ## Référence
