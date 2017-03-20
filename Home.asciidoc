@@ -26,6 +26,14 @@ GRANT ALL PRIVILEGES ON nom_table.* TO 'sdz'@'localhost' IDENTIFIED BY 'mot_de_p
 SET NAMES 'utf8';
 ----
 
+## Créer une base de donnée
+
+----
+CREATE DATABASE geo_data CHARACTER SET 'utf8';
+----
+
+
+
 ## Référence
 https://openclassrooms.com/courses/administrez-vos-bases-de-donnees-avec-mysql/installation-de-mysql[Cours Openclassroom sur le sujet]
 
