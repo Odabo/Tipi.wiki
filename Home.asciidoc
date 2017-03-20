@@ -41,7 +41,14 @@ USE base_donnee
 ### Création d'une table
 
 ----
-CREATE TABLE departement(code_departement SMALLINT NOT NULL, nom VARCHAR(40) NOT NULL, code_prefecture SMALLINT NOT NULL, code_region SMALLINT NOT NULL, limite_departement JSON NOT NULL, PRIMARY KEY (code_departement))ENGINE=INNODB;
+CREATE TABLE departement(
+code_departement SMALLINT NOT NULL,
+nom VARCHAR(40) NOT NULL, 
+code_prefecture SMALLINT NOT NULL, 
+code_region SMALLINT NOT NULL, 
+limite_departement JSON NOT NULL, 
+PRIMARY KEY (code_departement)
+)ENGINE=INNODB;
 ----
 ## Référence
 https://openclassrooms.com/courses/administrez-vos-bases-de-donnees-avec-mysql/installation-de-mysql[Cours Openclassroom sur le sujet]
