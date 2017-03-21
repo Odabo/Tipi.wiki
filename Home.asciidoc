@@ -17,7 +17,7 @@ mysql -u root -p
 ## Créer un utilisateur
 
 ----
-GRANT ALL PRIVILEGES ON nom_table.* TO 'sdz'@'localhost' IDENTIFIED BY 'mot_de_passe';
+GRANT ALL PRIVILEGES ON nom_table.* TO 'id'@'localhost' IDENTIFIED BY 'mot_de_passe';
 ----
 
 ## Eviter les problèmes d'encodage
